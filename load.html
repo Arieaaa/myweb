@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>个人博客登陆页面</title>
+        <link rel="stylesheet" type="text/css" href="./css/load.css"/>
+    </head>
+    <body>
+    <div class="container">
+        <div class="main">
+            <div class="sideleft">
+                <h1>个人博客网站</h1>
+                <h4>  登录</h4>
+                </br></br></br>
+                <h3>尽情创作属于你的小天地</h3>
+                <h3>让诗情画意填满你的世界</h3>
+                <h3>青天不老，你我依旧</h3>
+            </div>
+            <div class="sideright">
+                <div class="index">
+                    <form action="#" method="get">
+                        <p class="headline">用户登陆</p>
+                        <p class="astyle">用户名：</p>
+                        <input id="user" type="text" value="请输入你的用户名">
+                        <script type="text/javascript">
+                            var f = document.getElementById("user");
+                            var txts = f.value;
+                            f.onfocus = function () {
+                                if (f.value==txts)f.value=" ";
+                            }
+                            f.onblur = function () {
+                                if (f.value=="")f.value=txts;
+                            }
+                            </script>
+                        <p class="astyle">密码：</p>
+                        <input id="secret" type="text" value="请输入你的密码">
+                        <script type="text/javascript">
+                            var e = document.getElementById("secret");
+                            var txt = e.value;
+                            e.onfocus = function () {
+                                if (e.value==txt)e.value=" ";
+                            }
+                            e.onblur = function () {
+                                if (e.value=="")e.value=txt;
+                            }
+                            </script>
+                        <input type="button" value="登陆" name="login" onclick="window.location.href = 'index.html' " target="_blank">
+                        </br>
+                    </form>
+ 
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+                <ul>
+                    <li><a href="#">厚德</a></li>
+                    <li><a href="#">远志</a></li>
+                    <li><a href="#">笃学</a></li>
+                    <li><a href="#">创新</a></li>
+                </ul>
+ 
+        </div>
+ 
+    </div>
+</body>
+</html>
